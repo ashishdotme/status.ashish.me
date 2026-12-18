@@ -4,17 +4,17 @@
     "url": "https://scrobbler.ashish.me/health",
     "icon": "https://icons.duckduckgo.com/ip3/scrobbler.ashish.me.ico",
     "slug": "scrobbler",
-    "status": "down",
-    "uptime": "98.99%",
-    "uptimeDay": "91.81%",
-    "uptimeWeek": "92.67%",
-    "uptimeMonth": "98.31%",
-    "uptimeYear": "97.93%",
+    "status": "up",
+    "uptime": "98.97%",
+    "uptimeDay": "76.44%",
+    "uptimeWeek": "90.48%",
+    "uptimeMonth": "97.81%",
+    "uptimeYear": "97.89%",
     "time": 1223,
-    "timeDay": 360,
-    "timeWeek": 964,
-    "timeMonth": 1059,
-    "timeYear": 1309,
+    "timeDay": 623,
+    "timeWeek": 956,
+    "timeMonth": 1036,
+    "timeYear": 1308,
     "dailyMinutesDown": {
       "2026-01-05": 24,
       "2026-01-22": 1180,
@@ -37,7 +37,7 @@
       "2026-05-12": 48,
       "2026-12-16": 604,
       "2026-12-15": 16,
-      "2026-12-18": 118
+      "2026-12-18": 339
     }
   },
   {
@@ -54,7 +54,7 @@
     "time": 836,
     "timeDay": 582,
     "timeWeek": 572,
-    "timeMonth": 626,
+    "timeMonth": 624,
     "timeYear": 908,
     "dailyMinutesDown": {
       "2026-01-22": 1180,
@@ -104,7 +104,7 @@
     "time": 751,
     "timeDay": 454,
     "timeWeek": 590,
-    "timeMonth": 602,
+    "timeMonth": 595,
     "timeYear": 792,
     "dailyMinutesDown": {
       "2026-01-22": 1170,
