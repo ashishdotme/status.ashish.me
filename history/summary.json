@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/scrobbler.ashish.me.ico",
     "slug": "scrobbler",
     "status": "down",
-    "uptime": "98.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "90.48%",
-    "uptimeMonth": "97.81%",
-    "uptimeYear": "97.89%",
+    "uptime": "98.96%",
+    "uptimeDay": "91.34%",
+    "uptimeWeek": "89.24%",
+    "uptimeMonth": "97.52%",
+    "uptimeYear": "97.87%",
     "time": 1224,
     "timeDay": 1004,
     "timeWeek": 937,
-    "timeMonth": 1034,
+    "timeMonth": 1038,
     "timeYear": 1309,
     "dailyMinutesDown": {
       "2026-01-05": 24,
@@ -38,7 +38,7 @@
       "2026-12-16": 604,
       "2026-12-15": 16,
       "2026-12-18": 339,
-      "2026-12-21": 0
+      "2026-12-21": 125
     }
   },
   {
@@ -55,7 +55,7 @@
     "time": 837,
     "timeDay": 615,
     "timeWeek": 612,
-    "timeMonth": 626,
+    "timeMonth": 631,
     "timeYear": 908,
     "dailyMinutesDown": {
       "2026-01-22": 1180,
