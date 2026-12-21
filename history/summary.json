@@ -4,17 +4,17 @@
     "url": "https://scrobbler.ashish.me/health",
     "icon": "https://icons.duckduckgo.com/ip3/scrobbler.ashish.me.ico",
     "slug": "scrobbler",
-    "status": "down",
-    "uptime": "98.96%",
-    "uptimeDay": "91.34%",
-    "uptimeWeek": "89.24%",
-    "uptimeMonth": "97.52%",
-    "uptimeYear": "97.87%",
-    "time": 1224,
-    "timeDay": 1004,
-    "timeWeek": 937,
-    "timeMonth": 1038,
-    "timeYear": 1309,
+    "status": "up",
+    "uptime": "98.95%",
+    "uptimeDay": "79.77%",
+    "uptimeWeek": "87.59%",
+    "uptimeMonth": "97.14%",
+    "uptimeYear": "97.83%",
+    "time": 1223,
+    "timeDay": 982,
+    "timeWeek": 939,
+    "timeMonth": 1035,
+    "timeYear": 1308,
     "dailyMinutesDown": {
       "2026-01-05": 24,
       "2026-01-22": 1180,
@@ -38,7 +38,7 @@
       "2026-12-16": 604,
       "2026-12-15": 16,
       "2026-12-18": 339,
-      "2026-12-21": 125
+      "2026-12-21": 291
     }
   },
   {
